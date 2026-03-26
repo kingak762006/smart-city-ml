@@ -1,0 +1,20 @@
+venv/ 
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env/
+
+# Data files (optional but recommended)
+data/
+
+# Model files (optional if large)
+models/*.pkl
+
+# OS
+.DS_Store
+Thumbs.db
